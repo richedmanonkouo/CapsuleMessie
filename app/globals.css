@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html,
+body {
+  background: #0b0f2c;
+  color: #f6f1e7;
+}
+
+/* Respect des préférences de mouvement réduit */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus clavier visible, sur fond sombre */
+:focus-visible {
+  outline: 2px solid #d9b26f;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.sky-gradient {
+  background: radial-gradient(
+      ellipse 80% 60% at 50% -10%,
+      rgba(32, 37, 90, 0.55),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #0b0f2c 0%, #0a0d24 60%, #070915 100%);
+}

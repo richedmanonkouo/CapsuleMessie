@@ -21,7 +21,7 @@
     "@types/react": "18.3.3",
     "autoprefixer": "10.4.19",
     "dotenv": "16.4.5",
-    "postcss": "8.4.39",
+    "postcss": "8.5.18",
     "tailwindcss": "3.4.6",
     "tsx": "^4.23.1",
     "typescript": "5.5.3"
